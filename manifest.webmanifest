@@ -1,0 +1,32 @@
+{
+  "name": "ArtMap — Kinetic Palimpsest Atelier",
+  "short_name": "ArtMap",
+  "description": "Transform city drives and Google Maps Timelines into large-format 300-DPI paintings and animated creation GIFs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11100e",
+  "theme_color": "#11100e",
+  "orientation": "any",
+  "categories": ["art", "graphics", "navigation", "lifestyle"],
+  "icons": [
+    {
+      "src": "./pwa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
